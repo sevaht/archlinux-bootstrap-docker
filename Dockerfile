@@ -62,6 +62,7 @@ RUN set -euo pipefail \
         keychain openssh lsof \
         diffutils colordiff less \
         zip unzip fuse-zip \
+        bash-completion \
     && echo '%wheel ALL=(ALL) ALL' > /etc/sudoers.d/wheel \
     && echo 'Defaults passwd_timeout=0' > /etc/sudoers.d/disable_timeout \
     && useradd -G wheel -m "${ADMIN_USER}" \
